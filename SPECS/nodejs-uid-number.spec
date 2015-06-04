@@ -3,8 +3,8 @@
 %{?nodejs_find_provides_and_requires}
 
 Name:       %{?scl_prefix}nodejs-uid-number
-Version:    0.0.3
-Release:    7%{?dist}
+Version:    0.0.5
+Release:    1%{?dist}
 Summary:    Convert a username/group name to a UID/GID number
 License:    BSD
 Group:      System Environment/Libraries
@@ -40,9 +40,12 @@ rm -rf %{buildroot}
 %files
 %defattr(-,root,root,-)
 %{nodejs_sitelib}/uid-number
-%doc README.md LICENCE
+%doc README.md LICENSE
 
 %changelog
+* Mon Jan 12 2015 Tomas Hrcka <thrcka@redhat.com> - 0.0.5-1
+- New upstream release 0.0.5
+
 * Thu Oct 17 2013 Tomas Hrcka <thrcka@redhat.com> - 0.0.3-7
 - replace provides and requires with macro
 
